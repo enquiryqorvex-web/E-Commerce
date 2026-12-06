@@ -1,0 +1,26 @@
+services:
+  - type: web
+    name: avenza-backend
+    runtime: node
+    rootDir: backend
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGO_URI
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: CLIENT_URL
+        sync: false
+      - key: PUBLIC_URL
+        sync: false
+      - key: STORE_CURRENCY
+        value: INR
+      - key: LOW_STOCK_THRESHOLD
+        value: "3"
+      - key: PAYMENT_WINDOW_MINUTES
+        value: "30"

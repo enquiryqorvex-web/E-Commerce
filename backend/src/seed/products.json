@@ -1,0 +1,2404 @@
+[
+  {
+    "sku": "W-001",
+    "name": "Rosa Floral Wrap Dress",
+    "slug": "rosa-floral-wrap-dress",
+    "description": "A fluid wrap silhouette in lightweight viscose, printed with hand-painted roses. Flutter sleeves, a self-tie waist and a softly flared hem that moves with you.",
+    "details": [
+      "100% EcoVero™ viscose",
+      "Self-tie waist",
+      "Midi length",
+      "Machine wash cold"
+    ],
+    "price": 10999,
+    "discountPrice": null,
+    "category": "women",
+    "subcategory": "dresses",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1496747611176-843222e1e57c",
+        "alt": "Rosa Floral Wrap Dress — front view"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1496747611176-843222e1e57c?crop=focalpoint&fp-x=0.5&fp-y=0.4&fp-z=1.8",
+        "alt": "Rosa Floral Wrap Dress — detail"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1496747611176-843222e1e57c?crop=focalpoint&fp-x=0.5&fp-y=0.7&fp-z=2.4",
+        "alt": "Rosa Floral Wrap Dress — close-up"
+      }
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name": "Ivory",
+        "hex": "#f3eee4"
+      },
+      {
+        "name": "Blush",
+        "hex": "#e2b4a6"
+      }
+    ],
+    "stock": [
+      {
+        "size": "XS",
+        "quantity": 9
+      },
+      {
+        "size": "S",
+        "quantity": 7
+      },
+      {
+        "size": "M",
+        "quantity": 5
+      },
+      {
+        "size": "L",
+        "quantity": 0
+      },
+      {
+        "size": "XL",
+        "quantity": 12
+      }
+    ],
+    "isFeatured": false,
+    "isNewArrival": true,
+    "isTrending": true,
+    "isBestseller": false,
+    "badge": "",
+    "addedAt": "2026-11-25",
+    "rating": 4.8,
+    "reviewCount": 126
+  },
+  {
+    "sku": "W-002",
+    "name": "Crochet Fringe Poncho",
+    "slug": "crochet-fringe-poncho",
+    "description": "Open-weave crochet in a soft cotton blend, finished with a long hand-knotted fringe. Effortless over swimwear or a slip dress.",
+    "details": [
+      "80% cotton, 20% linen",
+      "Hand-finished fringe",
+      "One size",
+      "Hand wash"
+    ],
+    "price": 7599,
+    "discountPrice": null,
+    "category": "women",
+    "subcategory": "knitwear",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1434389677669-e08b4cac3105",
+        "alt": "Crochet Fringe Poncho — front view"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?crop=focalpoint&fp-x=0.5&fp-y=0.4&fp-z=1.8",
+        "alt": "Crochet Fringe Poncho — detail"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?crop=focalpoint&fp-x=0.5&fp-y=0.7&fp-z=2.4",
+        "alt": "Crochet Fringe Poncho — close-up"
+      }
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      {
+        "name": "Ivory",
+        "hex": "#f3eee4"
+      },
+      {
+        "name": "Sand",
+        "hex": "#d9cbb6"
+      }
+    ],
+    "stock": [
+      {
+        "size": "One Size",
+        "quantity": 6
+      }
+    ],
+    "isFeatured": false,
+    "isNewArrival": true,
+    "isTrending": false,
+    "isBestseller": false,
+    "badge": "Limited",
+    "addedAt": "2026-11-24",
+    "rating": 4.6,
+    "reviewCount": 48
+  },
+  {
+    "sku": "W-003",
+    "name": "Blush Utility Jogger",
+    "slug": "blush-utility-jogger",
+    "description": "A relaxed jogger in fluid crepe with flap utility pockets and elasticated cuffs. Dress it up with heels or down with sneakers.",
+    "details": [
+      "Recycled polyester crepe",
+      "Elasticated waist & cuffs",
+      "Flap pockets",
+      "Machine wash"
+    ],
+    "price": 8099,
+    "discountPrice": 5899,
+    "category": "women",
+    "subcategory": "trousers",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1",
+        "alt": "Blush Utility Jogger — front view"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?crop=focalpoint&fp-x=0.5&fp-y=0.4&fp-z=1.8",
+        "alt": "Blush Utility Jogger — detail"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?crop=focalpoint&fp-x=0.5&fp-y=0.7&fp-z=2.4",
+        "alt": "Blush Utility Jogger — close-up"
+      }
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name": "Blush",
+        "hex": "#e2b4a6"
+      },
+      {
+        "name": "Sand",
+        "hex": "#d9cbb6"
+      },
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "stock": [
+      {
+        "size": "XS",
+        "quantity": 3
+      },
+      {
+        "size": "S",
+        "quantity": 5
+      },
+      {
+        "size": "M",
+        "quantity": 0
+      },
+      {
+        "size": "L",
+        "quantity": 10
+      },
+      {
+        "size": "XL",
+        "quantity": 2
+      }
+    ],
+    "isFeatured": false,
+    "isNewArrival": false,
+    "isTrending": true,
+    "isBestseller": false,
+    "badge": "",
+    "addedAt": "2026-10-04",
+    "rating": 4.5,
+    "reviewCount": 212
+  },
+  {
+    "sku": "W-004",
+    "name": "Teal Satin Halter Jumpsuit",
+    "slug": "teal-satin-halter-jumpsuit",
+    "description": "Liquid satin cut into a plunging halter neckline with wide palazzo legs. An evening statement with the ease of a single piece.",
+    "details": [
+      "Satin-finish crepe",
+      "Concealed back zip",
+      "Wide leg",
+      "Dry clean only"
+    ],
+    "price": 13499,
+    "discountPrice": null,
+    "category": "women",
+    "subcategory": "dresses",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1495385794356-15371f348c31",
+        "alt": "Teal Satin Halter Jumpsuit — front view"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1495385794356-15371f348c31?crop=focalpoint&fp-x=0.5&fp-y=0.4&fp-z=1.8",
+        "alt": "Teal Satin Halter Jumpsuit — detail"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1495385794356-15371f348c31?crop=focalpoint&fp-x=0.5&fp-y=0.7&fp-z=2.4",
+        "alt": "Teal Satin Halter Jumpsuit — close-up"
+      }
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name": "Teal",
+        "hex": "#13707a"
+      },
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "stock": [
+      {
+        "size": "XS",
+        "quantity": 6
+      },
+      {
+        "size": "S",
+        "quantity": 12
+      },
+      {
+        "size": "M",
+        "quantity": 4
+      },
+      {
+        "size": "L",
+        "quantity": 9
+      },
+      {
+        "size": "XL",
+        "quantity": 0
+      }
+    ],
+    "isFeatured": false,
+    "isNewArrival": true,
+    "isTrending": false,
+    "isBestseller": false,
+    "badge": "Exclusive",
+    "addedAt": "2026-11-22",
+    "rating": 4.7,
+    "reviewCount": 64
+  },
+  {
+    "sku": "W-005",
+    "name": "Chevron Chunky Knit Sweater",
+    "slug": "chevron-chunky-knit-sweater",
+    "description": "A bold chevron intarsia knitted in a cosy wool-alpaca blend. Slightly cropped with dropped shoulders for an easy, oversized fit.",
+    "details": [
+      "50% wool, 30% alpaca, 20% polyamide",
+      "Relaxed fit",
+      "Ribbed trims",
+      "Hand wash"
+    ],
+    "price": 8399,
+    "discountPrice": null,
+    "category": "women",
+    "subcategory": "knitwear",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1475180098004-ca77a66827be",
+        "alt": "Chevron Chunky Knit Sweater — front view"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1475180098004-ca77a66827be?crop=focalpoint&fp-x=0.5&fp-y=0.4&fp-z=1.8",
+        "alt": "Chevron Chunky Knit Sweater — detail"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1475180098004-ca77a66827be?crop=focalpoint&fp-x=0.5&fp-y=0.7&fp-z=2.4",
+        "alt": "Chevron Chunky Knit Sweater — close-up"
+      }
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name": "Camel",
+        "hex": "#b48a5a"
+      },
+      {
+        "name": "Ivory",
+        "hex": "#f3eee4"
+      }
+    ],
+    "stock": [
+      {
+        "size": "XS",
+        "quantity": 11
+      },
+      {
+        "size": "S",
+        "quantity": 13
+      },
+      {
+        "size": "M",
+        "quantity": 7
+      },
+      {
+        "size": "L",
+        "quantity": 2
+      },
+      {
+        "size": "XL",
+        "quantity": 4
+      }
+    ],
+    "isFeatured": true,
+    "isNewArrival": false,
+    "isTrending": false,
+    "isBestseller": true,
+    "badge": "Bestseller",
+    "addedAt": "2026-09-20",
+    "rating": 4.9,
+    "reviewCount": 341
+  },
+  {
+    "sku": "W-006",
+    "name": "Ruffled Organza Dress",
+    "slug": "ruffled-organza-dress",
+    "description": "Sheer flocked organza gathered into voluminous off-the-shoulder sleeves and tiered ruffles. Romantic, light and utterly modern.",
+    "details": [
+      "Flocked organza",
+      "Fully lined",
+      "Elasticated neckline",
+      "Dry clean only"
+    ],
+    "price": 16099,
+    "discountPrice": null,
+    "category": "women",
+    "subcategory": "dresses",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1581044777550-4cfa60707c03",
+        "alt": "Ruffled Organza Dress — front view"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1581044777550-4cfa60707c03?crop=focalpoint&fp-x=0.5&fp-y=0.4&fp-z=1.8",
+        "alt": "Ruffled Organza Dress — detail"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1581044777550-4cfa60707c03?crop=focalpoint&fp-x=0.5&fp-y=0.7&fp-z=2.4",
+        "alt": "Ruffled Organza Dress — close-up"
+      }
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name": "Blush",
+        "hex": "#e2b4a6"
+      }
+    ],
+    "stock": [
+      {
+        "size": "XS",
+        "quantity": 6
+      },
+      {
+        "size": "S",
+        "quantity": 6
+      },
+      {
+        "size": "M",
+        "quantity": 8
+      },
+      {
+        "size": "L",
+        "quantity": 13
+      },
+      {
+        "size": "XL",
+        "quantity": 9
+      }
+    ],
+    "isFeatured": false,
+    "isNewArrival": true,
+    "isTrending": true,
+    "isBestseller": false,
+    "badge": "",
+    "addedAt": "2026-11-20",
+    "rating": 4.8,
+    "reviewCount": 37
+  },
+  {
+    "sku": "W-007",
+    "name": "Scarlet Draped Gown",
+    "slug": "scarlet-draped-gown",
+    "description": "A sculpted mini with a sweeping asymmetric drape that falls to the floor. Long sleeves, a high neck and pure red-carpet drama.",
+    "details": [
+      "Stretch crepe",
+      "Asymmetric train",
+      "Concealed zip",
+      "Dry clean only"
+    ],
+    "price": 21199,
+    "discountPrice": null,
+    "category": "women",
+    "subcategory": "dresses",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1612336307429-8a898d10e223",
+        "alt": "Scarlet Draped Gown — front view"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1612336307429-8a898d10e223?crop=focalpoint&fp-x=0.5&fp-y=0.4&fp-z=1.8",
+        "alt": "Scarlet Draped Gown — detail"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1612336307429-8a898d10e223?crop=focalpoint&fp-x=0.5&fp-y=0.7&fp-z=2.4",
+        "alt": "Scarlet Draped Gown — close-up"
+      }
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name": "Scarlet",
+        "hex": "#b3202a"
+      },
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "stock": [
+      {
+        "size": "XS",
+        "quantity": 5
+      },
+      {
+        "size": "S",
+        "quantity": 9
+      },
+      {
+        "size": "M",
+        "quantity": 7
+      },
+      {
+        "size": "L",
+        "quantity": 2
+      },
+      {
+        "size": "XL",
+        "quantity": 2
+      }
+    ],
+    "isFeatured": false,
+    "isNewArrival": false,
+    "isTrending": true,
+    "isBestseller": false,
+    "badge": "Limited",
+    "addedAt": "2026-09-06",
+    "rating": 4.9,
+    "reviewCount": 58
+  },
+  {
+    "sku": "W-008",
+    "name": "Belted Floral Midi Dress",
+    "slug": "belted-floral-midi-dress",
+    "description": "A full-skirted midi in crisp floral cotton, cinched with a woven raffia belt. Flutter sleeves and a wrap neckline complete the look.",
+    "details": [
+      "100% organic cotton",
+      "Removable raffia belt",
+      "Side pockets",
+      "Machine wash cold"
+    ],
+    "price": 15199,
+    "discountPrice": 11799,
+    "category": "women",
+    "subcategory": "dresses",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1",
+        "alt": "Belted Floral Midi Dress — front view"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?crop=focalpoint&fp-x=0.5&fp-y=0.4&fp-z=1.8",
+        "alt": "Belted Floral Midi Dress — detail"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?crop=focalpoint&fp-x=0.5&fp-y=0.7&fp-z=2.4",
+        "alt": "Belted Floral Midi Dress — close-up"
+      }
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name": "Scarlet",
+        "hex": "#b3202a"
+      }
+    ],
+    "stock": [
+      {
+        "size": "XS",
+        "quantity": 0
+      },
+      {
+        "size": "S",
+        "quantity": 8
+      },
+      {
+        "size": "M",
+        "quantity": 8
+      },
+      {
+        "size": "L",
+        "quantity": 13
+      },
+      {
+        "size": "XL",
+        "quantity": 13
+      }
+    ],
+    "isFeatured": true,
+    "isNewArrival": false,
+    "isTrending": false,
+    "isBestseller": true,
+    "badge": "",
+    "addedAt": "2026-08-30",
+    "rating": 4.7,
+    "reviewCount": 189
+  },
+  {
+    "sku": "W-009",
+    "name": "Plum Off-Shoulder Gown",
+    "slug": "plum-off-shoulder-gown",
+    "description": "A body-skimming column gown with a folded Bardot neckline. Heavy stretch jersey gives a sculpted, polished finish.",
+    "details": [
+      "Heavyweight stretch jersey",
+      "Bardot neckline",
+      "Floor length",
+      "Dry clean only"
+    ],
+    "price": 19499,
+    "discountPrice": null,
+    "category": "women",
+    "subcategory": "dresses",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1566174053879-31528523f8ae",
+        "alt": "Plum Off-Shoulder Gown — front view"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1566174053879-31528523f8ae?crop=focalpoint&fp-x=0.5&fp-y=0.4&fp-z=1.8",
+        "alt": "Plum Off-Shoulder Gown — detail"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1566174053879-31528523f8ae?crop=focalpoint&fp-x=0.5&fp-y=0.7&fp-z=2.4",
+        "alt": "Plum Off-Shoulder Gown — close-up"
+      }
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name": "Plum",
+        "hex": "#5a1d4a"
+      },
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "stock": [
+      {
+        "size": "XS",
+        "quantity": 0
+      },
+      {
+        "size": "S",
+        "quantity": 3
+      },
+      {
+        "size": "M",
+        "quantity": 5
+      },
+      {
+        "size": "L",
+        "quantity": 0
+      },
+      {
+        "size": "XL",
+        "quantity": 6
+      }
+    ],
+    "isFeatured": true,
+    "isNewArrival": false,
+    "isTrending": false,
+    "isBestseller": true,
+    "badge": "",
+    "addedAt": "2026-08-23",
+    "rating": 4.8,
+    "reviewCount": 92
+  },
+  {
+    "sku": "W-010",
+    "name": "Tartan Wool Blazer",
+    "slug": "tartan-wool-blazer",
+    "description": "An oversized single-breasted blazer in a deep navy tartan. Padded shoulders, flap pockets and a relaxed, borrowed-from-the-boys fit.",
+    "details": [
+      "70% wool, 30% polyester",
+      "Fully lined",
+      "Oversized fit",
+      "Dry clean only"
+    ],
+    "price": 15199,
+    "discountPrice": null,
+    "category": "women",
+    "subcategory": "outerwear",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1485968579580-b6d095142e6e",
+        "alt": "Tartan Wool Blazer — front view"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1485968579580-b6d095142e6e?crop=focalpoint&fp-x=0.5&fp-y=0.4&fp-z=1.8",
+        "alt": "Tartan Wool Blazer — detail"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1485968579580-b6d095142e6e?crop=focalpoint&fp-x=0.5&fp-y=0.7&fp-z=2.4",
+        "alt": "Tartan Wool Blazer — close-up"
+      }
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name": "Navy",
+        "hex": "#1d2840"
+      }
+    ],
+    "stock": [
+      {
+        "size": "XS",
+        "quantity": 0
+      },
+      {
+        "size": "S",
+        "quantity": 9
+      },
+      {
+        "size": "M",
+        "quantity": 3
+      },
+      {
+        "size": "L",
+        "quantity": 12
+      },
+      {
+        "size": "XL",
+        "quantity": 8
+      }
+    ],
+    "isFeatured": false,
+    "isNewArrival": true,
+    "isTrending": false,
+    "isBestseller": false,
+    "badge": "",
+    "addedAt": "2026-11-16",
+    "rating": 4.6,
+    "reviewCount": 73
+  },
+  {
+    "sku": "W-011",
+    "name": "Burgundy Wool Coat",
+    "slug": "burgundy-wool-coat",
+    "description": "A double-faced wool coat with a dramatic funnel collar and clean, minimal lines. Warm, structured and endlessly elegant.",
+    "details": [
+      "80% wool, 20% cashmere",
+      "Funnel collar",
+      "Concealed fastening",
+      "Dry clean only"
+    ],
+    "price": 33099,
+    "discountPrice": 24599,
+    "category": "women",
+    "subcategory": "outerwear",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1483985988355-763728e1935b",
+        "alt": "Burgundy Wool Coat — front view"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1483985988355-763728e1935b?crop=focalpoint&fp-x=0.5&fp-y=0.4&fp-z=1.8",
+        "alt": "Burgundy Wool Coat — detail"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1483985988355-763728e1935b?crop=focalpoint&fp-x=0.5&fp-y=0.7&fp-z=2.4",
+        "alt": "Burgundy Wool Coat — close-up"
+      }
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name": "Burgundy",
+        "hex": "#5e1a24"
+      },
+      {
+        "name": "Camel",
+        "hex": "#b48a5a"
+      }
+    ],
+    "stock": [
+      {
+        "size": "XS",
+        "quantity": 8
+      },
+      {
+        "size": "S",
+        "quantity": 4
+      },
+      {
+        "size": "M",
+        "quantity": 8
+      },
+      {
+        "size": "L",
+        "quantity": 13
+      },
+      {
+        "size": "XL",
+        "quantity": 9
+      }
+    ],
+    "isFeatured": true,
+    "isNewArrival": false,
+    "isTrending": true,
+    "isBestseller": true,
+    "badge": "",
+    "addedAt": "2026-08-09",
+    "rating": 4.9,
+    "reviewCount": 267
+  },
+  {
+    "sku": "W-012",
+    "name": "Rust Satin Bomber",
+    "slug": "rust-satin-bomber",
+    "description": "A lightweight bomber in soft-sheen satin with ribbed trims and a utility sleeve pocket. The perfect transitional layer.",
+    "details": [
+      "Recycled satin shell",
+      "Ribbed collar & cuffs",
+      "Two-way zip",
+      "Machine wash"
+    ],
+    "price": 10099,
+    "discountPrice": null,
+    "category": "unisex",
+    "subcategory": "outerwear",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea",
+        "alt": "Rust Satin Bomber — front view"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?crop=focalpoint&fp-x=0.5&fp-y=0.4&fp-z=1.8",
+        "alt": "Rust Satin Bomber — detail"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?crop=focalpoint&fp-x=0.5&fp-y=0.7&fp-z=2.4",
+        "alt": "Rust Satin Bomber — close-up"
+      }
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name": "Rust",
+        "hex": "#b5694a"
+      },
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "stock": [
+      {
+        "size": "XS",
+        "quantity": 13
+      },
+      {
+        "size": "S",
+        "quantity": 5
+      },
+      {
+        "size": "M",
+        "quantity": 9
+      },
+      {
+        "size": "L",
+        "quantity": 4
+      },
+      {
+        "size": "XL",
+        "quantity": 4
+      }
+    ],
+    "isFeatured": false,
+    "isNewArrival": true,
+    "isTrending": false,
+    "isBestseller": false,
+    "badge": "",
+    "addedAt": "2026-11-14",
+    "rating": 4.5,
+    "reviewCount": 41
+  },
+  {
+    "sku": "W-013",
+    "name": "Trail Graphic Tee",
+    "slug": "trail-graphic-tee",
+    "description": "A boxy, heavyweight cotton tee with a vintage-inspired mountain print. Garment-washed for a broken-in feel from day one.",
+    "details": [
+      "100% organic cotton",
+      "Boxy fit",
+      "Garment washed",
+      "Machine wash"
+    ],
+    "price": 2999,
+    "discountPrice": null,
+    "category": "women",
+    "subcategory": "tops",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1554568218-0f1715e72254",
+        "alt": "Trail Graphic Tee — front view"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1554568218-0f1715e72254?crop=focalpoint&fp-x=0.5&fp-y=0.4&fp-z=1.8",
+        "alt": "Trail Graphic Tee — detail"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1554568218-0f1715e72254?crop=focalpoint&fp-x=0.5&fp-y=0.7&fp-z=2.4",
+        "alt": "Trail Graphic Tee — close-up"
+      }
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#ffffff"
+      }
+    ],
+    "stock": [
+      {
+        "size": "XS",
+        "quantity": 4
+      },
+      {
+        "size": "S",
+        "quantity": 4
+      },
+      {
+        "size": "M",
+        "quantity": 6
+      },
+      {
+        "size": "L",
+        "quantity": 11
+      },
+      {
+        "size": "XL",
+        "quantity": 9
+      }
+    ],
+    "isFeatured": true,
+    "isNewArrival": false,
+    "isTrending": false,
+    "isBestseller": true,
+    "badge": "",
+    "addedAt": "2026-07-26",
+    "rating": 4.4,
+    "reviewCount": 158
+  },
+  {
+    "sku": "M-001",
+    "name": "Essential Cotton Tee",
+    "slug": "essential-cotton-tee-white",
+    "description": "The perfect white tee. Cut from dense Supima® cotton with a clean crew neck and a tailored-yet-relaxed fit that holds its shape.",
+    "details": [
+      "100% Supima® cotton",
+      "Regular fit",
+      "220 gsm",
+      "Machine wash"
+    ],
+    "price": 2499,
+    "discountPrice": null,
+    "category": "men",
+    "subcategory": "tops",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab",
+        "alt": "Essential Cotton Tee — front view"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?crop=focalpoint&fp-x=0.5&fp-y=0.2&fp-z=1.6",
+        "alt": "Essential Cotton Tee — detail"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?crop=focalpoint&fp-x=0.3&fp-y=0.55&fp-z=1.5",
+        "alt": "Essential Cotton Tee — close-up"
+      }
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#ffffff"
+      },
+      {
+        "name": "Black",
+        "hex": "#111111"
+      },
+      {
+        "name": "Grey Marl",
+        "hex": "#9b9b9b"
+      }
+    ],
+    "stock": [
+      {
+        "size": "XS",
+        "quantity": 11
+      },
+      {
+        "size": "S",
+        "quantity": 3
+      },
+      {
+        "size": "M",
+        "quantity": 5
+      },
+      {
+        "size": "L",
+        "quantity": 0
+      },
+      {
+        "size": "XL",
+        "quantity": 10
+      }
+    ],
+    "isFeatured": true,
+    "isNewArrival": false,
+    "isTrending": false,
+    "isBestseller": true,
+    "badge": "Bestseller",
+    "addedAt": "2026-07-19",
+    "rating": 4.8,
+    "reviewCount": 612
+  },
+  {
+    "sku": "M-002",
+    "name": "Black Leather Biker Jacket",
+    "slug": "black-leather-biker-jacket",
+    "description": "An icon, refined. Supple lambskin leather, asymmetric zip, snap-down lapels and belted hem — built to soften and age beautifully.",
+    "details": [
+      "100% lambskin leather",
+      "Quilted lining",
+      "Silver-tone hardware",
+      "Specialist leather clean"
+    ],
+    "price": 29699,
+    "discountPrice": null,
+    "category": "men",
+    "subcategory": "outerwear",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1551028719-00167b16eac5",
+        "alt": "Black Leather Biker Jacket — front view"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1551028719-00167b16eac5?crop=focalpoint&fp-x=0.5&fp-y=0.4&fp-z=1.8",
+        "alt": "Black Leather Biker Jacket — detail"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1551028719-00167b16eac5?crop=focalpoint&fp-x=0.5&fp-y=0.7&fp-z=2.4",
+        "alt": "Black Leather Biker Jacket — close-up"
+      }
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "stock": [
+      {
+        "size": "XS",
+        "quantity": 6
+      },
+      {
+        "size": "S",
+        "quantity": 6
+      },
+      {
+        "size": "M",
+        "quantity": 2
+      },
+      {
+        "size": "L",
+        "quantity": 7
+      },
+      {
+        "size": "XL",
+        "quantity": 3
+      }
+    ],
+    "isFeatured": true,
+    "isNewArrival": false,
+    "isTrending": true,
+    "isBestseller": true,
+    "badge": "Bestseller",
+    "addedAt": "2026-07-12",
+    "rating": 4.9,
+    "reviewCount": 204
+  },
+  {
+    "sku": "M-003",
+    "name": "Navy Slim-Fit Suit",
+    "slug": "navy-slim-fit-suit",
+    "description": "A sharp two-piece in Italian stretch wool. Notch lapels, a slim tapered trouser and half-canvas construction for a clean drape.",
+    "details": [
+      "98% wool, 2% elastane",
+      "Half-canvas jacket",
+      "Slim fit",
+      "Dry clean only"
+    ],
+    "price": 33899,
+    "discountPrice": null,
+    "category": "men",
+    "subcategory": "tailoring",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1617137968427-85924c800a22",
+        "alt": "Navy Slim-Fit Suit — front view"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1617137968427-85924c800a22?crop=focalpoint&fp-x=0.5&fp-y=0.4&fp-z=1.8",
+        "alt": "Navy Slim-Fit Suit — detail"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1617137968427-85924c800a22?crop=focalpoint&fp-x=0.5&fp-y=0.7&fp-z=2.4",
+        "alt": "Navy Slim-Fit Suit — close-up"
+      }
+    ],
+    "sizes": [
+      "44",
+      "46",
+      "48",
+      "50",
+      "52",
+      "54"
+    ],
+    "colors": [
+      {
+        "name": "Navy",
+        "hex": "#1d2840"
+      }
+    ],
+    "stock": [
+      {
+        "size": "44",
+        "quantity": 6
+      },
+      {
+        "size": "46",
+        "quantity": 10
+      },
+      {
+        "size": "48",
+        "quantity": 12
+      },
+      {
+        "size": "50",
+        "quantity": 5
+      },
+      {
+        "size": "52",
+        "quantity": 0
+      },
+      {
+        "size": "54",
+        "quantity": 13
+      }
+    ],
+    "isFeatured": false,
+    "isNewArrival": true,
+    "isTrending": true,
+    "isBestseller": false,
+    "badge": "",
+    "addedAt": "2026-11-22",
+    "rating": 4.7,
+    "reviewCount": 88
+  },
+  {
+    "sku": "M-004",
+    "name": "Cognac Leather Jacket",
+    "slug": "cognac-leather-jacket",
+    "description": "Rich cognac nappa leather cut into a modern biker with a sculpted collar and diagonal zips. Warmth with an edge.",
+    "details": [
+      "100% nappa leather",
+      "Cotton twill lining",
+      "Antique brass hardware",
+      "Specialist leather clean"
+    ],
+    "price": 38999,
+    "discountPrice": 32199,
+    "category": "men",
+    "subcategory": "outerwear",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1487222477894-8943e31ef7b2",
+        "alt": "Cognac Leather Jacket — front view"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?crop=focalpoint&fp-x=0.5&fp-y=0.4&fp-z=1.8",
+        "alt": "Cognac Leather Jacket — detail"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?crop=focalpoint&fp-x=0.5&fp-y=0.7&fp-z=2.4",
+        "alt": "Cognac Leather Jacket — close-up"
+      }
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name": "Cognac",
+        "hex": "#8a4b2a"
+      }
+    ],
+    "stock": [
+      {
+        "size": "XS",
+        "quantity": 4
+      },
+      {
+        "size": "S",
+        "quantity": 0
+      },
+      {
+        "size": "M",
+        "quantity": 2
+      },
+      {
+        "size": "L",
+        "quantity": 7
+      },
+      {
+        "size": "XL",
+        "quantity": 13
+      }
+    ],
+    "isFeatured": false,
+    "isNewArrival": false,
+    "isTrending": true,
+    "isBestseller": false,
+    "badge": "",
+    "addedAt": "2026-06-28",
+    "rating": 4.8,
+    "reviewCount": 76
+  },
+  {
+    "sku": "M-005",
+    "name": "Crisp Poplin Shirt",
+    "slug": "crisp-poplin-shirt",
+    "description": "A wardrobe cornerstone in fine two-fold cotton poplin. Cutaway collar, mother-of-pearl buttons and a tailored silhouette.",
+    "details": [
+      "100% two-fold cotton",
+      "Cutaway collar",
+      "Mother-of-pearl buttons",
+      "Machine wash"
+    ],
+    "price": 6699,
+    "discountPrice": null,
+    "category": "men",
+    "subcategory": "shirts",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1603252109303-2751441dd157",
+        "alt": "Crisp Poplin Shirt — front view"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1603252109303-2751441dd157?crop=focalpoint&fp-x=0.5&fp-y=0.4&fp-z=1.8",
+        "alt": "Crisp Poplin Shirt — detail"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1603252109303-2751441dd157?crop=focalpoint&fp-x=0.5&fp-y=0.7&fp-z=2.4",
+        "alt": "Crisp Poplin Shirt — close-up"
+      }
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#ffffff"
+      },
+      {
+        "name": "Chambray",
+        "hex": "#6d88a8"
+      }
+    ],
+    "stock": [
+      {
+        "size": "XS",
+        "quantity": 9
+      },
+      {
+        "size": "S",
+        "quantity": 9
+      },
+      {
+        "size": "M",
+        "quantity": 13
+      },
+      {
+        "size": "L",
+        "quantity": 8
+      },
+      {
+        "size": "XL",
+        "quantity": 10
+      }
+    ],
+    "isFeatured": true,
+    "isNewArrival": false,
+    "isTrending": false,
+    "isBestseller": true,
+    "badge": "",
+    "addedAt": "2026-06-21",
+    "rating": 4.7,
+    "reviewCount": 298
+  },
+  {
+    "sku": "M-006",
+    "name": "Chambray Dot Shirt",
+    "slug": "chambray-dot-shirt",
+    "description": "Soft-washed chambray with a subtle woven dot. A relaxed point-collar shirt that works tucked or loose.",
+    "details": [
+      "100% cotton chambray",
+      "Point collar",
+      "Relaxed fit",
+      "Machine wash"
+    ],
+    "price": 5899,
+    "discountPrice": null,
+    "category": "men",
+    "subcategory": "shirts",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c",
+        "alt": "Chambray Dot Shirt — front view"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?crop=focalpoint&fp-x=0.5&fp-y=0.4&fp-z=1.8",
+        "alt": "Chambray Dot Shirt — detail"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?crop=focalpoint&fp-x=0.5&fp-y=0.7&fp-z=2.4",
+        "alt": "Chambray Dot Shirt — close-up"
+      }
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name": "Chambray",
+        "hex": "#6d88a8"
+      }
+    ],
+    "stock": [
+      {
+        "size": "XS",
+        "quantity": 4
+      },
+      {
+        "size": "S",
+        "quantity": 4
+      },
+      {
+        "size": "M",
+        "quantity": 4
+      },
+      {
+        "size": "L",
+        "quantity": 9
+      },
+      {
+        "size": "XL",
+        "quantity": 3
+      }
+    ],
+    "isFeatured": false,
+    "isNewArrival": true,
+    "isTrending": false,
+    "isBestseller": false,
+    "badge": "",
+    "addedAt": "2026-11-19",
+    "rating": 4.5,
+    "reviewCount": 54
+  },
+  {
+    "sku": "M-007",
+    "name": "Raw Indigo Straight Jeans",
+    "slug": "raw-indigo-straight-jeans",
+    "description": "A classic straight leg in 13.5oz raw Japanese denim. Fades to your own shape — the more you wear them, the better they get.",
+    "details": [
+      "100% cotton selvedge denim",
+      "Straight leg",
+      "Button fly",
+      "Wash sparingly"
+    ],
+    "price": 8399,
+    "discountPrice": null,
+    "category": "men",
+    "subcategory": "denim",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80",
+        "alt": "Raw Indigo Straight Jeans — front view"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?crop=focalpoint&fp-x=0.5&fp-y=0.4&fp-z=1.8",
+        "alt": "Raw Indigo Straight Jeans — detail"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?crop=focalpoint&fp-x=0.5&fp-y=0.7&fp-z=2.4",
+        "alt": "Raw Indigo Straight Jeans — close-up"
+      }
+    ],
+    "sizes": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36",
+      "38"
+    ],
+    "colors": [
+      {
+        "name": "Indigo",
+        "hex": "#25304a"
+      },
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "stock": [
+      {
+        "size": "28",
+        "quantity": 4
+      },
+      {
+        "size": "30",
+        "quantity": 5
+      },
+      {
+        "size": "32",
+        "quantity": 9
+      },
+      {
+        "size": "34",
+        "quantity": 13
+      },
+      {
+        "size": "36",
+        "quantity": 3
+      },
+      {
+        "size": "38",
+        "quantity": 3
+      }
+    ],
+    "isFeatured": true,
+    "isNewArrival": false,
+    "isTrending": false,
+    "isBestseller": true,
+    "badge": "Bestseller",
+    "addedAt": "2026-10-05",
+    "rating": 4.6,
+    "reviewCount": 421
+  },
+  {
+    "sku": "M-008",
+    "name": "Heavyweight Logo Tee",
+    "slug": "heavyweight-black-tee",
+    "description": "A boxy heavyweight tee with a small embroidered chest crest. Dense 260 gsm jersey that keeps its structure wash after wash.",
+    "details": [
+      "100% organic cotton",
+      "260 gsm",
+      "Boxy fit",
+      "Machine wash"
+    ],
+    "price": 2999,
+    "discountPrice": null,
+    "category": "men",
+    "subcategory": "tops",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1618354691373-d851c5c3a990",
+        "alt": "Heavyweight Logo Tee — front view"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?crop=focalpoint&fp-x=0.55&fp-y=0.35&fp-z=1.6",
+        "alt": "Heavyweight Logo Tee — detail"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?crop=focalpoint&fp-x=0.6&fp-y=0.4&fp-z=2.8",
+        "alt": "Heavyweight Logo Tee — close-up"
+      }
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      },
+      {
+        "name": "White",
+        "hex": "#ffffff"
+      }
+    ],
+    "stock": [
+      {
+        "size": "XS",
+        "quantity": 6
+      },
+      {
+        "size": "S",
+        "quantity": 12
+      },
+      {
+        "size": "M",
+        "quantity": 4
+      },
+      {
+        "size": "L",
+        "quantity": 9
+      },
+      {
+        "size": "XL",
+        "quantity": 9
+      }
+    ],
+    "isFeatured": false,
+    "isNewArrival": true,
+    "isTrending": false,
+    "isBestseller": false,
+    "badge": "",
+    "addedAt": "2026-11-17",
+    "rating": 4.5,
+    "reviewCount": 97
+  },
+  {
+    "sku": "M-009",
+    "name": "Suede Trucker Jacket",
+    "slug": "suede-trucker-jacket",
+    "description": "Buttery goat suede shaped into a clean trucker silhouette. Chest flap pockets and tonal buttons for understated luxury.",
+    "details": [
+      "100% goat suede",
+      "Cupro lining",
+      "Regular fit",
+      "Specialist suede clean"
+    ],
+    "price": 24599,
+    "discountPrice": null,
+    "category": "men",
+    "subcategory": "outerwear",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1617114919297-3c8ddb01f599",
+        "alt": "Suede Trucker Jacket — front view"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1617114919297-3c8ddb01f599?crop=focalpoint&fp-x=0.5&fp-y=0.4&fp-z=1.8",
+        "alt": "Suede Trucker Jacket — detail"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1617114919297-3c8ddb01f599?crop=focalpoint&fp-x=0.5&fp-y=0.7&fp-z=2.4",
+        "alt": "Suede Trucker Jacket — close-up"
+      }
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name": "Camel",
+        "hex": "#b48a5a"
+      },
+      {
+        "name": "Cognac",
+        "hex": "#8a4b2a"
+      }
+    ],
+    "stock": [
+      {
+        "size": "XS",
+        "quantity": 9
+      },
+      {
+        "size": "S",
+        "quantity": 0
+      },
+      {
+        "size": "M",
+        "quantity": 13
+      },
+      {
+        "size": "L",
+        "quantity": 8
+      },
+      {
+        "size": "XL",
+        "quantity": 6
+      }
+    ],
+    "isFeatured": false,
+    "isNewArrival": true,
+    "isTrending": true,
+    "isBestseller": false,
+    "badge": "",
+    "addedAt": "2026-11-16",
+    "rating": 4.8,
+    "reviewCount": 45
+  },
+  {
+    "sku": "M-010",
+    "name": "Utility Field Jacket",
+    "slug": "utility-field-jacket",
+    "description": "A rugged four-pocket field jacket in waxed cotton canvas. Corduroy collar, storm cuffs and a weatherproof finish.",
+    "details": [
+      "100% waxed cotton",
+      "Corduroy collar",
+      "Four utility pockets",
+      "Wipe clean"
+    ],
+    "price": 18599,
+    "discountPrice": 14399,
+    "category": "unisex",
+    "subcategory": "outerwear",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1488161628813-04466f872be2",
+        "alt": "Utility Field Jacket — front view"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1488161628813-04466f872be2?crop=focalpoint&fp-x=0.47&fp-y=0.55&fp-z=2.2",
+        "alt": "Utility Field Jacket — detail"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1488161628813-04466f872be2?crop=focalpoint&fp-x=0.5&fp-y=0.75&fp-z=2.6",
+        "alt": "Utility Field Jacket — close-up"
+      }
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name": "Khaki",
+        "hex": "#7b7457"
+      },
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "stock": [
+      {
+        "size": "XS",
+        "quantity": 3
+      },
+      {
+        "size": "S",
+        "quantity": 11
+      },
+      {
+        "size": "M",
+        "quantity": 0
+      },
+      {
+        "size": "L",
+        "quantity": 10
+      },
+      {
+        "size": "XL",
+        "quantity": 8
+      }
+    ],
+    "isFeatured": false,
+    "isNewArrival": false,
+    "isTrending": false,
+    "isBestseller": false,
+    "badge": "",
+    "addedAt": "2026-09-14",
+    "rating": 4.6,
+    "reviewCount": 83
+  },
+  {
+    "sku": "W-014",
+    "name": "Striped Wide-Leg Trousers",
+    "slug": "striped-wide-leg-trousers",
+    "description": "High-waisted palazzo trousers in fluid pinstripe crepe. Pressed front pleats and a floor-skimming wide leg elongate the silhouette.",
+    "details": [
+      "Recycled polyester crepe",
+      "High waist, front pleats",
+      "Side zip fastening",
+      "Machine wash cold"
+    ],
+    "price": 7599,
+    "discountPrice": null,
+    "category": "women",
+    "subcategory": "trousers",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1509631179647-0177331693ae",
+        "alt": "Striped Wide-Leg Trousers — front view"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1509631179647-0177331693ae?crop=focalpoint&fp-x=0.5&fp-y=0.35&fp-z=1.8",
+        "alt": "Striped Wide-Leg Trousers — detail"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1509631179647-0177331693ae?crop=focalpoint&fp-x=0.5&fp-y=0.7&fp-z=2.2",
+        "alt": "Striped Wide-Leg Trousers — close-up"
+      }
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      },
+      {
+        "name": "Navy",
+        "hex": "#1d2840"
+      }
+    ],
+    "stock": [
+      {
+        "size": "XS",
+        "quantity": 3
+      },
+      {
+        "size": "S",
+        "quantity": 7
+      },
+      {
+        "size": "M",
+        "quantity": 13
+      },
+      {
+        "size": "L",
+        "quantity": 8
+      },
+      {
+        "size": "XL",
+        "quantity": 12
+      }
+    ],
+    "isFeatured": false,
+    "isNewArrival": true,
+    "isTrending": true,
+    "isBestseller": false,
+    "badge": "",
+    "addedAt": "2026-11-14",
+    "rating": 4.6,
+    "reviewCount": 52
+  },
+  {
+    "sku": "U-001",
+    "name": "Sunshine Fleece Tracksuit",
+    "slug": "sunshine-fleece-tracksuit",
+    "description": "A cropped hoodie and relaxed jogger in brushed-back organic fleece. Sold as a set — wear together for impact or break them up.",
+    "details": [
+      "100% organic cotton fleece",
+      "Hoodie + jogger set",
+      "Relaxed fit",
+      "Machine wash"
+    ],
+    "price": 12699,
+    "discountPrice": 10099,
+    "category": "unisex",
+    "subcategory": "sets",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f",
+        "alt": "Sunshine Fleece Tracksuit — front view"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?crop=focalpoint&fp-x=0.5&fp-y=0.3&fp-z=1.9",
+        "alt": "Sunshine Fleece Tracksuit — detail"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?crop=focalpoint&fp-x=0.5&fp-y=0.65&fp-z=2",
+        "alt": "Sunshine Fleece Tracksuit — close-up"
+      }
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name": "Marigold",
+        "hex": "#e3a72f"
+      },
+      {
+        "name": "Sand",
+        "hex": "#d9cbb6"
+      },
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "stock": [
+      {
+        "size": "XS",
+        "quantity": 3
+      },
+      {
+        "size": "S",
+        "quantity": 7
+      },
+      {
+        "size": "M",
+        "quantity": 11
+      },
+      {
+        "size": "L",
+        "quantity": 6
+      },
+      {
+        "size": "XL",
+        "quantity": 6
+      }
+    ],
+    "isFeatured": false,
+    "isNewArrival": true,
+    "isTrending": true,
+    "isBestseller": false,
+    "badge": "",
+    "addedAt": "2026-11-25",
+    "rating": 4.7,
+    "reviewCount": 88
+  },
+  {
+    "sku": "U-002",
+    "name": "Garment-Dyed Pocket Tee",
+    "slug": "garment-dyed-pocket-tee",
+    "description": "Heavyweight jersey dyed after construction for rich, lived-in colour. A boxy cut with a patch chest pocket — the tee everyone can share.",
+    "details": [
+      "100% organic cotton",
+      "240 gsm",
+      "Garment dyed",
+      "Machine wash"
+    ],
+    "price": 3299,
+    "discountPrice": null,
+    "category": "unisex",
+    "subcategory": "tops",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1523381210434-271e8be1f52b",
+        "alt": "Garment-Dyed Pocket Tee — front view"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?crop=focalpoint&fp-x=0.5&fp-y=0.22&fp-z=1.8",
+        "alt": "Garment-Dyed Pocket Tee — detail"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?crop=focalpoint&fp-x=0.2&fp-y=0.75&fp-z=2.2",
+        "alt": "Garment-Dyed Pocket Tee — close-up"
+      }
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name": "Sage",
+        "hex": "#7d8f7a"
+      },
+      {
+        "name": "Black",
+        "hex": "#111111"
+      },
+      {
+        "name": "White",
+        "hex": "#ffffff"
+      }
+    ],
+    "stock": [
+      {
+        "size": "XS",
+        "quantity": 8
+      },
+      {
+        "size": "S",
+        "quantity": 6
+      },
+      {
+        "size": "M",
+        "quantity": 4
+      },
+      {
+        "size": "L",
+        "quantity": 9
+      },
+      {
+        "size": "XL",
+        "quantity": 9
+      }
+    ],
+    "isFeatured": true,
+    "isNewArrival": false,
+    "isTrending": false,
+    "isBestseller": true,
+    "badge": "Bestseller",
+    "addedAt": "2026-08-24",
+    "rating": 4.8,
+    "reviewCount": 274
+  },
+  {
+    "sku": "U-004",
+    "name": "Peace Graphic Tee",
+    "slug": "peace-graphic-tee",
+    "description": "A soft, slightly cropped tee with a screen-printed skeleton peace sign. Washed for a vintage hand-feel.",
+    "details": [
+      "100% cotton",
+      "Screen-printed graphic",
+      "Relaxed fit",
+      "Machine wash inside out"
+    ],
+    "price": 3299,
+    "discountPrice": null,
+    "category": "unisex",
+    "subcategory": "tops",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c",
+        "alt": "Peace Graphic Tee — front view"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?crop=focalpoint&fp-x=0.5&fp-y=0.45&fp-z=2",
+        "alt": "Peace Graphic Tee — detail"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?crop=focalpoint&fp-x=0.5&fp-y=0.25&fp-z=1.8",
+        "alt": "Peace Graphic Tee — close-up"
+      }
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      },
+      {
+        "name": "White",
+        "hex": "#ffffff"
+      }
+    ],
+    "stock": [
+      {
+        "size": "XS",
+        "quantity": 10
+      },
+      {
+        "size": "S",
+        "quantity": 4
+      },
+      {
+        "size": "M",
+        "quantity": 8
+      },
+      {
+        "size": "L",
+        "quantity": 13
+      },
+      {
+        "size": "XL",
+        "quantity": 9
+      }
+    ],
+    "isFeatured": false,
+    "isNewArrival": true,
+    "isTrending": false,
+    "isBestseller": false,
+    "badge": "",
+    "addedAt": "2026-11-23",
+    "rating": 4.4,
+    "reviewCount": 39
+  },
+  {
+    "sku": "A-001",
+    "name": "Rosso Top-Handle Bag",
+    "slug": "rosso-top-handle-bag",
+    "description": "A structured top-handle bag in smooth calf leather with a polished turn-lock closure and detachable shoulder strap.",
+    "details": [
+      "100% calf leather",
+      "Detachable strap",
+      "Suede-lined interior",
+      "24 × 18 × 10 cm"
+    ],
+    "price": 25399,
+    "discountPrice": null,
+    "category": "accessories",
+    "subcategory": "bags",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1584917865442-de89df76afd3",
+        "alt": "Rosso Top-Handle Bag — front view"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?crop=focalpoint&fp-x=0.5&fp-y=0.45&fp-z=1.4",
+        "alt": "Rosso Top-Handle Bag — detail"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?crop=focalpoint&fp-x=0.25&fp-y=0.62&fp-z=2.6",
+        "alt": "Rosso Top-Handle Bag — close-up"
+      }
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      {
+        "name": "Scarlet",
+        "hex": "#b3202a"
+      },
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "stock": [
+      {
+        "size": "One Size",
+        "quantity": 11
+      }
+    ],
+    "isFeatured": true,
+    "isNewArrival": false,
+    "isTrending": true,
+    "isBestseller": true,
+    "badge": "Bestseller",
+    "addedAt": "2026-08-10",
+    "rating": 4.9,
+    "reviewCount": 132
+  },
+  {
+    "sku": "A-002",
+    "name": "Wicker Frame Handbag",
+    "slug": "wicker-frame-handbag",
+    "description": "Hand-woven rattan meets tan leather trims in a sculptural frame bag. Summer-ready, with a magnetic flap closure.",
+    "details": [
+      "Hand-woven rattan",
+      "Leather trims",
+      "Cotton lining",
+      "22 × 20 × 12 cm"
+    ],
+    "price": 15199,
+    "discountPrice": null,
+    "category": "accessories",
+    "subcategory": "bags",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1590874103328-eac38a683ce7",
+        "alt": "Wicker Frame Handbag — front view"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?crop=focalpoint&fp-x=0.5&fp-y=0.4&fp-z=1.8",
+        "alt": "Wicker Frame Handbag — detail"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?crop=focalpoint&fp-x=0.5&fp-y=0.7&fp-z=2.4",
+        "alt": "Wicker Frame Handbag — close-up"
+      }
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      {
+        "name": "Natural",
+        "hex": "#c8a46e"
+      }
+    ],
+    "stock": [
+      {
+        "size": "One Size",
+        "quantity": 2
+      }
+    ],
+    "isFeatured": false,
+    "isNewArrival": true,
+    "isTrending": false,
+    "isBestseller": false,
+    "badge": "",
+    "addedAt": "2026-11-21",
+    "rating": 4.7,
+    "reviewCount": 29
+  },
+  {
+    "sku": "A-003",
+    "name": "Gold Round Sunglasses",
+    "slug": "gold-round-sunglasses",
+    "description": "Featherweight titanium frames in a timeless round shape with polarised bottle-green lenses and 100% UV protection.",
+    "details": [
+      "Titanium frame",
+      "Polarised lenses",
+      "UV400 protection",
+      "Includes leather case"
+    ],
+    "price": 10999,
+    "discountPrice": null,
+    "category": "accessories",
+    "subcategory": "eyewear",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1511499767150-a48a237f0083",
+        "alt": "Gold Round Sunglasses — front view"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?crop=focalpoint&fp-x=0.5&fp-y=0.4&fp-z=1.8",
+        "alt": "Gold Round Sunglasses — detail"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?crop=focalpoint&fp-x=0.5&fp-y=0.7&fp-z=2.4",
+        "alt": "Gold Round Sunglasses — close-up"
+      }
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      {
+        "name": "Gold",
+        "hex": "#c9a45c"
+      }
+    ],
+    "stock": [
+      {
+        "size": "One Size",
+        "quantity": 13
+      }
+    ],
+    "isFeatured": false,
+    "isNewArrival": false,
+    "isTrending": true,
+    "isBestseller": false,
+    "badge": "",
+    "addedAt": "2026-07-27",
+    "rating": 4.6,
+    "reviewCount": 71
+  },
+  {
+    "sku": "A-004",
+    "name": "Sculpted Runner Sneaker",
+    "slug": "sculpted-runner-sneaker",
+    "description": "A chunky, sculpted runner with layered suede and mesh panels in a pastel palette. Cushioned for all-day comfort.",
+    "details": [
+      "Suede & mesh upper",
+      "EVA cushioned sole",
+      "Removable insole",
+      "Spot clean"
+    ],
+    "price": 16899,
+    "discountPrice": 13499,
+    "category": "accessories",
+    "subcategory": "shoes",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1560769629-975ec94e6a86",
+        "alt": "Sculpted Runner Sneaker — front view"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1560769629-975ec94e6a86?crop=focalpoint&fp-x=0.5&fp-y=0.4&fp-z=1.8",
+        "alt": "Sculpted Runner Sneaker — detail"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1560769629-975ec94e6a86?crop=focalpoint&fp-x=0.5&fp-y=0.7&fp-z=2.4",
+        "alt": "Sculpted Runner Sneaker — close-up"
+      }
+    ],
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "colors": [
+      {
+        "name": "Ivory",
+        "hex": "#f3eee4"
+      }
+    ],
+    "stock": [
+      {
+        "size": "36",
+        "quantity": 8
+      },
+      {
+        "size": "37",
+        "quantity": 13
+      },
+      {
+        "size": "38",
+        "quantity": 10
+      },
+      {
+        "size": "39",
+        "quantity": 0
+      },
+      {
+        "size": "40",
+        "quantity": 13
+      },
+      {
+        "size": "41",
+        "quantity": 8
+      },
+      {
+        "size": "42",
+        "quantity": 3
+      },
+      {
+        "size": "43",
+        "quantity": 12
+      },
+      {
+        "size": "44",
+        "quantity": 5
+      }
+    ],
+    "isFeatured": false,
+    "isNewArrival": false,
+    "isTrending": true,
+    "isBestseller": false,
+    "badge": "",
+    "addedAt": "2026-07-20",
+    "rating": 4.5,
+    "reviewCount": 118
+  },
+  {
+    "sku": "A-005",
+    "name": "Minimal Leather Sneaker",
+    "slug": "minimal-leather-sneaker",
+    "description": "Clean, low-profile sneakers in full-grain Italian leather on a stitched rubber cupsole. The everyday shoe, perfected.",
+    "details": [
+      "Full-grain leather",
+      "Stitched cupsole",
+      "Leather lining",
+      "Made in Portugal"
+    ],
+    "price": 11799,
+    "discountPrice": null,
+    "category": "accessories",
+    "subcategory": "shoes",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1544441893-675973e31985",
+        "alt": "Minimal Leather Sneaker — front view"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1544441893-675973e31985?crop=focalpoint&fp-x=0.5&fp-y=0.4&fp-z=1.8",
+        "alt": "Minimal Leather Sneaker — detail"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1544441893-675973e31985?crop=focalpoint&fp-x=0.5&fp-y=0.7&fp-z=2.4",
+        "alt": "Minimal Leather Sneaker — close-up"
+      }
+    ],
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#ffffff"
+      }
+    ],
+    "stock": [
+      {
+        "size": "36",
+        "quantity": 13
+      },
+      {
+        "size": "37",
+        "quantity": 8
+      },
+      {
+        "size": "38",
+        "quantity": 13
+      },
+      {
+        "size": "39",
+        "quantity": 8
+      },
+      {
+        "size": "40",
+        "quantity": 10
+      },
+      {
+        "size": "41",
+        "quantity": 0
+      },
+      {
+        "size": "42",
+        "quantity": 6
+      },
+      {
+        "size": "43",
+        "quantity": 11
+      },
+      {
+        "size": "44",
+        "quantity": 4
+      }
+    ],
+    "isFeatured": true,
+    "isNewArrival": false,
+    "isTrending": false,
+    "isBestseller": true,
+    "badge": "",
+    "addedAt": "2026-07-13",
+    "rating": 4.8,
+    "reviewCount": 356
+  }
+]
